@@ -1,8 +1,8 @@
 {
- "time_utc": "2026-11-29T04:43:48Z",
+ "time_utc": "2026-11-29T13:47:46Z",
  "marks": {
-  "BTC-PERP": 59253.5061379273,
-  "ZEC-PERP": 722.926419817236
+  "BTC-PERP": 59555.4900501117,
+  "ZEC-PERP": 729.496934844844
  },
  "src": {
   "BTC-PERP": "variational",
@@ -10,7 +10,7 @@
  },
  "funding_apr": {
   "ZEC-PERP": 0.1095,
-  "BTC-PERP": 0.1059
+  "BTC-PERP": 0.07986
  },
  "note": "trading_alerts.py가 5분마다 기록. 페이지는 브라우저에서 Variational을 못 부를 때 이 값을 써요"
 }
