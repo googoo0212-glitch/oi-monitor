@@ -1,31 +1,31 @@
 {
- "time_utc": "2026-11-29T13:47:46Z",
+ "time_utc": "2026-11-29T21:28:19Z",
  "marks": {
-  "GOOGL-PERP": 279.1714338531024,
-  "CRWV-PERP": 44.51594530184409,
-  "UNI-PERP": 4.69990457300165,
-  "BTC-PERP": 59555.4900501117,
-  "NVDA-PERP": 151.5490649653015,
-  "ZEC-PERP": 729.496934844844,
-  "HYPE-PERP": 63.5199072709377
+  "HYPE-PERP": 64.5296818252212,
+  "GOOGL-PERP": 279.1135667647485,
+  "UNI-PERP": 4.63449116514215,
+  "CRWV-PERP": 44.51149755461525,
+  "ZEC-PERP": 737.167350242041,
+  "NVDA-PERP": 150.2949948294725,
+  "BTC-PERP": 59738.4762180714
  },
  "src": {
+  "HYPE-PERP": "variational",
   "GOOGL-PERP": "variational",
-  "CRWV-PERP": "variational",
   "UNI-PERP": "variational",
-  "BTC-PERP": "variational",
-  "NVDA-PERP": "variational",
+  "CRWV-PERP": "variational",
   "ZEC-PERP": "variational",
-  "HYPE-PERP": "variational"
+  "NVDA-PERP": "variational",
+  "BTC-PERP": "variational"
  },
  "funding_apr": {
+  "CRWV-PERP": 0.0,
   "GOOGL-PERP": 0.0,
+  "UNI-PERP": -0.01241,
+  "BTC-PERP": 0.1095,
+  "NVDA-PERP": 0.0,
   "ZEC-PERP": 0.1095,
-  "HYPE-PERP": 0.1095,
-  "BTC-PERP": 0.07986,
-  "CRWV-PERP": 0.2638,
-  "UNI-PERP": 0.01854,
-  "NVDA-PERP": 0.2265
+  "HYPE-PERP": 0.1095
  },
  "note": "trading_alerts.py가 5분마다 기록. 페이지는 브라우저에서 Variational을 못 부를 때 이 값을 써요"
 }
