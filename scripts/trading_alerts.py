@@ -176,9 +176,10 @@ def daily(T, S, alerts):
     ts = datetime.now(KST).strftime("%m/%d %H:%M")
     lines = [f"📈 {T.get('title', '현구 트레이딩')} 요약 ({ts} KST)", "",
              f"💰 자산 {usd(S['equity'])} · 미실현 {usdS(S['equity'] - S['cash'])} · {S['oi'] / S['equity']:.1f}배" + ("" if S["rows"] else " (포지션 없음)"),
-             (f"🧯 손절 다 맞으면 {usd(S['worst'])} → 차값 빼고 여유 {usd(S['spare'])}" + (f" (계획 포함 {usd(S['worst_plan'] - T['rules']['reserve_usd'])})" if S['worst_plan'] != S['worst'] else "")
+             ("🧯 포지션 없음" + (f" · 진입 계획 최대 손실 {usdS(-(S['worst'] - S['worst_plan']))}" if S['worst_plan'] != S['worst'] else "") if not S["rows"] else
+(f"🧯 손절 다 맞으면 {usd(S['worst'])} → 차값 빼고 여유 {usd(S['spare'])}" + (f" (계획 포함 {usd(S['worst_plan'] - T['rules']['reserve_usd'])})" if S['worst_plan'] != S['worst'] else "")
               if T['rules'].get('reserve_usd', 0) > 0 else
-              f"🧯 BTC {prc(T['ladder']['basket_stop']) if T.get('ladder') else '손절'} 손절 시 자산 {usd(S['worst'])}" + (f" (사다리까지 다 사면 {usd(S['worst_plan'])})" if S['worst_plan'] != S['worst'] else "")),
+              f"🧯 BTC {prc(T['ladder']['basket_stop']) if T.get('ladder') else '손절'} 손절 시 자산 {usd(S['worst'])}" + (f" (사다리까지 다 사면 {usd(S['worst_plan'])})" if S['worst_plan'] != S['worst'] else ""))),
              (f"📅 {T['rules']['check_date'][5:].replace('-', '/')} 점검 D-{S['dday']}" if S["dday"] > 0 else f"📅 {T['rules']['check_date'][5:].replace('-', '/')} 점검일"), ""]
     for r in sorted(S["rows"], key=lambda r: r["to_stop"] if r["to_stop"] is not None else 9):
         p = r["p"]

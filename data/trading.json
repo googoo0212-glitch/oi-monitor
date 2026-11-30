@@ -1,7 +1,7 @@
 {
  "_설명": "현구 계정 방향성 트레이딩. 포지션을 사고팔거나 손절가를 바꾸면 이 파일만 고치면 돼요 (GitHub 연필 아이콘 → 수정 → Commit). 지갑 주소는 넣지 않아요.",
  "account": "현구",
- "updated": "2026-11-30 09:01 KST",
+ "updated": "2026-11-30 09:10 KST",
  "snapshot": {
   "time": "2026-11-30 09:01 KST",
   "balance": 4035.49,
@@ -26,7 +26,7 @@
  "positions": [],
  "plans": [],
  "ladder": {
-  "name": "BTC 기준 사다리 3칸 ($12k)",
+  "name": "장기 재진입 구간 (5파 끝) — 금액은 VAR 들어오면 확정",
   "_사용법": "BTC가 칸 가격에 오면 그 칸 비중만큼 바스켓 전 종목을 산다. 실행한 칸은 done에 가격을 넣고(예: [53000]), 체결 내역은 positions에 추가",
   "trigger": {
    "symbol": "BTC",
@@ -34,11 +34,11 @@
   },
   "levels": [
    {
-    "price": 58000,
+    "price": 53706,
     "weight": 0.333333
    },
    {
-    "price": 53000,
+    "price": 51585,
     "weight": 0.333333
    },
    {
@@ -77,33 +77,6 @@
     "group": "크립토",
     "how": "시장가",
     "beta": 1.5
-   },
-   {
-    "symbol": "NVDA",
-    "instrument": "NVDA-PERP",
-    "usd": 1500,
-    "group": "AI 주식",
-    "stock": true,
-    "how": "미국장 열려 있을 때 시장가",
-    "beta": 1.0
-   },
-   {
-    "symbol": "CRWV",
-    "instrument": "CRWV-PERP",
-    "usd": 1500,
-    "group": "AI 주식",
-    "stock": true,
-    "how": "미국장 열려 있을 때 시장가",
-    "beta": 1.0
-   },
-   {
-    "symbol": "GOOGL",
-    "instrument": "GOOGL-PERP",
-    "usd": 1500,
-    "group": "AI 주식",
-    "stock": true,
-    "how": "미국장 열려 있을 때 시장가",
-    "beta": 1.0
    }
   ],
   "basket_stop": 40000,
@@ -115,7 +88,21 @@
   "hold": true,
   "linked": true,
   "after_note": "3칸(48k)까지 사고 그 뒤는 다시 정하기",
-  "hold_note": "11/30 전부 익절. 최종 목적지 48k 관점 — 다음 진입 계획 다시 정하기",
-  "review_at": 48000
- }
+  "hold_note": "(5)파 목표 53,706 / 51,585 / 최종 48,000에서 BTC·알트(ZEC·UNI·HYPE) 재진입. 주식은 제외. 금액·손절은 VAR 받으면 확정",
+  "review_at": 53706
+ },
+ "levels": [
+  {
+   "price": 53706,
+   "note": "(5)파 목표(4시간) — 장기 재진입 1차 검토"
+  },
+  {
+   "price": 51585,
+   "note": "(5)파 목표(일봉) — 장기 재진입 2차"
+  },
+  {
+   "price": 48000,
+   "note": "최종 목적지 — 장기 재진입 3차"
+  }
+ ]
 }
