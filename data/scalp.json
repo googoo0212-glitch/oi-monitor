@@ -3,12 +3,12 @@
  "account": "엄마",
  "title": "단타 (엄마 계정)",
  "tag": "[단타]",
- "updated": "2026-11-26 00:20 KST",
+ "updated": "2026-11-30 09:01 KST",
  "snapshot": {
-  "time": "2026-11-26 00:10 KST",
-  "balance": 243.19,
-  "upnl": -14.36,
-  "_note": "BTC·ZEC 체결 후 화면"
+  "time": "2026-11-30 09:01 KST",
+  "balance": 321.78,
+  "upnl": 0,
+  "_note": "11/30 전부 익절 후"
  },
  "rules": {
   "telegram": true,
@@ -23,106 +23,20 @@
   "check_note": "여행(12/8~11) 전 단타 포지션 정리 여부 확인",
   "_규칙": "한 번 손절되면 그 주 단타 종료 · 진입할 때 TP/SL 같이 걸기 · 57,000 위로 가면 손절을 평단으로"
  },
- "positions": [
-  {
-   "symbol": "BTC",
-   "instrument": "BTC-PERP",
-   "side": "long",
-   "qty": 0.017178,
-   "entry": 58264.27,
-   "mm_rate": 0.01,
-   "stop": 54400,
-   "group": "크립토",
-   "stop_rule": "피보 1.113(54,543) 아래 54,400 — 깨지면 전부 정리"
-  },
-  {
-   "symbol": "ZEC",
-   "instrument": "ZEC-PERP",
-   "side": "long",
-   "qty": 0.7175,
-   "entry": 697.764,
-   "mm_rate": 0.025,
-   "stop": null,
-   "group": "크립토",
-   "link": "BTC-PERP",
-   "link_stop": 54400,
-   "beta": 1.5,
-   "stop_rule": "개별 손절 없음 — BTC 손절 때 같이 정리 (BTC의 1.5배로 추정)"
-  }
- ],
+ "positions": [],
  "plans": [],
- "ladder": {
-  "name": "BTC 추가 매수 지정가 55,200",
-  "trigger": {
-   "symbol": "BTC",
-   "instrument": "BTC-PERP"
-  },
-  "levels": [
-   {
-    "price": 55200,
-    "weight": 1.0
-   }
-  ],
-  "basket": [
-   {
-    "symbol": "BTC",
-    "instrument": "BTC-PERP",
-    "usd": 993,
-    "group": "크립토",
-    "how": "지정가 0.017985 (걸려 있음)"
-   }
-  ],
-  "basket_stop": 54400,
-  "basket_stop_note": "BTC 54,400(피보 1.113 54,543 아래) 깨지면 전부 정리",
-  "linked": true,
-  "hard_stop_note": "알트는 개별 손절 없이 BTC 손절 때 같이 정리 (알트 손실은 BTC의 1.5배로 추정)",
-  "near_pct": 0.005,
-  "done": []
- },
  "levels": [
   {
-   "price": 64500,
-   "note": "월요일 고점 — 나머지 익절"
+   "price": 57200,
+   "note": "되돌림 유동성 2차"
   },
   {
-   "price": 61600,
-   "note": "PDH — 절반 익절"
+   "price": 55100,
+   "note": "되돌림 유동성 3차 (전 저점)"
   },
   {
-   "price": 60141,
-   "note": "피보 0 (직전 고점)"
-  },
-  {
-   "price": 59500,
-   "note": "55,200 체결됐으면 손절을 평단(약 56,700)으로"
-  },
-  {
-   "price": 57626,
-   "note": "피보 0.5"
-  },
-  {
-   "price": 57033,
-   "note": "피보 0.618"
-  },
-  {
-   "price": 56188,
-   "note": "피보 0.786"
-  },
-  {
-   "price": 55200,
-   "note": "추가 매수 지정가 (BTC 0.017985)"
-  },
-  {
-   "price": 55111,
-   "note": "피보 1 · 전 저점"
-  },
-  {
-   "price": 54543,
-   "note": "피보 1.113 (스탑헌팅)"
-  },
-  {
-   "price": 54400,
-   "note": "손절 — BTC·ZEC 전부 정리"
+   "price": 48000,
+   "note": "최종 목적지 관점"
   }
  ]
 }
