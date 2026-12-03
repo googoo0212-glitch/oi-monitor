@@ -19,10 +19,10 @@
  "_lv:BTC-PERP:54400": "above",
  "_lv:BTC-PERP:62983": "below",
  "_lv:BTC-PERP:60700": "below",
- "_lv:BTC-PERP:59000": "above",
- "_lv:BTC-PERP:57200": "above",
- "_lv:BTC-PERP:55120": "above",
- "_lv:BTC-PERP:53706": "above",
+ "_lv:BTC-PERP:59000": "below",
+ "_lv:BTC-PERP:57200": "below",
+ "_lv:BTC-PERP:55120": "below",
+ "_lv:BTC-PERP:53706": "below",
  "_lv:BTC-PERP:51585": "above",
  "_lv:BTC-PERP:48000": "above"
 }
