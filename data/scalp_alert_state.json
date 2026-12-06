@@ -24,5 +24,10 @@
  "_lv:BTC-PERP:55120": "below",
  "_lv:BTC-PERP:53706": "below",
  "_lv:BTC-PERP:51585": "below",
- "_lv:BTC-PERP:48000": "below"
+ "_lv:BTC-PERP:48000": "below",
+ "check": {
+  "lv": "am",
+  "t": 1796591978.9183013,
+  "text": "12/07 점검: 여행(12/8~11) 전 단타 포지션 정리 여부 확인"
+ }
 }
