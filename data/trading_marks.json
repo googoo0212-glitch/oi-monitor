@@ -1,22 +1,22 @@
 {
- "time_utc": "2026-12-07T12:05:43Z",
+ "time_utc": "2026-12-08T01:50:36Z",
  "marks": {
-  "ZEC-PERP": 797.508208518868,
-  "UNI-PERP": 3.955581542951669,
-  "HYPE-PERP": 60.8779741825215,
-  "BTC-PERP": 47573.8766698151
+  "UNI-PERP": 3.887953390529203,
+  "ZEC-PERP": 750.233596993969,
+  "HYPE-PERP": 57.9375509041578,
+  "BTC-PERP": 46806.4917479051
  },
  "src": {
-  "ZEC-PERP": "variational",
   "UNI-PERP": "variational",
+  "ZEC-PERP": "variational",
   "HYPE-PERP": "variational",
   "BTC-PERP": "variational"
  },
  "funding_apr": {
-  "UNI-PERP": 0.06465,
-  "ZEC-PERP": 0.1095,
-  "HYPE-PERP": 0.1095,
-  "BTC-PERP": -0.07744
+  "BTC-PERP": 0.05393,
+  "HYPE-PERP": 0.0971,
+  "UNI-PERP": 0.1095,
+  "ZEC-PERP": 0.1095
  },
  "note": "trading_alerts.py가 5분마다 기록. 페이지는 브라우저에서 Variational을 못 부를 때 이 값을 써요"
 }
