@@ -7,7 +7,7 @@
  "_lv:BTC-PERP:53793": "above",
  "_lv:BTC-PERP:52900": "above",
  "_lv:BTC-PERP:50000": "above",
- "_daily": "2026-12-08",
+ "_daily": "2026-12-09",
  "_lv:BTC-PERP:60141": "below",
  "_lv:BTC-PERP:59500": "above",
  "_lv:BTC-PERP:57626": "above",
@@ -24,10 +24,10 @@
  "_lv:BTC-PERP:55120": "below",
  "_lv:BTC-PERP:53706": "below",
  "_lv:BTC-PERP:51585": "below",
- "_lv:BTC-PERP:48000": "below",
+ "_lv:BTC-PERP:48000": "above",
  "check": {
   "lv": "am",
-  "t": 1796694637.0085735,
+  "t": 1796802998.5096438,
   "text": "12/07 점검: 여행(12/8~11) 전 단타 포지션 정리 여부 확인"
  }
 }
