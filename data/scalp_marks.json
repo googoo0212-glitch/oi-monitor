@@ -1,13 +1,13 @@
 {
- "time_utc": "2026-12-11T21:05:40Z",
+ "time_utc": "2026-12-12T10:59:16Z",
  "marks": {
-  "BTC-PERP": 46488.7269892667
+  "BTC-PERP": 47664.2226320603
  },
  "src": {
   "BTC-PERP": "variational"
  },
  "funding_apr": {
-  "BTC-PERP": 0.07163
+  "BTC-PERP": 0.03595
  },
  "note": "trading_alerts.py가 5분마다 기록. 페이지는 브라우저에서 Variational을 못 부를 때 이 값을 써요"
 }
