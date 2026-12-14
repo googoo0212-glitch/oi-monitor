@@ -3,7 +3,7 @@
  "account": "엄마",
  "title": "단타 (엄마 계정)",
  "tag": "[단타]",
- "updated": "2026-11-30 09:10 KST",
+ "updated": "2026-12-14 10:15 KST",
  "snapshot": {
   "time": "2026-11-30 09:01 KST",
   "balance": 321.78,
@@ -11,7 +11,7 @@
   "_note": "11/30 전부 익절 후"
  },
  "rules": {
-  "telegram": true,
+  "telegram": false,
   "repeat_minutes": 30,
   "daily_summary": true,
   "daily_summary_hour_kst": 9,
@@ -21,7 +21,8 @@
   "stop_near_pct": 0.01,
   "check_date": "2026-12-07",
   "check_note": "여행(12/8~11) 전 단타 포지션 정리 여부 확인",
-  "_규칙": "한 번 손절되면 그 주 단타 종료 · 진입할 때 TP/SL 같이 걸기 · 57,000 위로 가면 손절을 평단으로"
+  "_규칙": "한 번 손절되면 그 주 단타 종료 · 진입할 때 TP/SL 같이 걸기 · 57,000 위로 가면 손절을 평단으로",
+  "_보류": "2026-12-14 전부 보류 — 텔레그램 알림 끔 (다시 켜려면 telegram을 true로)"
  },
  "positions": [],
  "plans": [
