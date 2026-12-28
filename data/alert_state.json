@@ -2,5 +2,9 @@
  "_daily": "2026-12-28",
  "_cmds": true,
  "_tg_offset": 351782466,
- "_var_err": null
+ "_var_err": null,
+ "pingu01": {
+  "level": "리밸런싱",
+  "t": 1798478286.862036
+ }
 }
